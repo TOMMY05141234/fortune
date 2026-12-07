@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>夜の電話占いノート｜無料分だけで、損せず試す</title>
+<meta name="description" content="電話占いは「当たるか」より「話を聞いてもらえるか」で選ぶ。無料特典の違いと、無料分だけで試す手順をまとめました。">
+<style>
+  :root{
+    --paper:#ffffff;
+    --paper-2:#eef6f1;
+    --ink:#1c2e25;
+    --ink-soft:#4b5a52;
+    --line:#d6e4db;
+    --accent:#1f7a4d;
+    --accent-soft:#dcefe3;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{font-size:16px}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic",YuGothic,"Meiryo",sans-serif;
+    line-height:1.9;
+    letter-spacing:.02em;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent)}
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px}
+  .serif{font-family:"Hiragino Mincho ProN","Yu Mincho",YuMincho,"Noto Serif JP",serif}
+
+  .pr{background:var(--ink);color:#e9e4da;font-size:.78rem;text-align:center;padding:6px 12px;letter-spacing:.04em}
+  header.site{border-bottom:1px solid var(--line)}
+  header.site .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
+  .logo{font-weight:700;font-size:1.05rem;text-decoration:none;color:var(--ink)}
+  .logo span{color:var(--accent)}
+  header nav a{font-size:.85rem;color:var(--ink-soft);text-decoration:none;margin-left:16px}
+
+  .hero{padding:56px 0 40px}
+  .hero .kicker{font-size:.85rem;color:var(--accent);font-weight:700;margin-bottom:14px}
+  .hero h1{font-size:clamp(1.7rem,5.2vw,2.5rem);line-height:1.45;font-weight:700;margin-bottom:22px}
+  .hero p{color:var(--ink-soft);max-width:36em}
+  .author{display:flex;gap:14px;align-items:flex-start;margin-top:28px;padding-top:22px;border-top:1px dashed var(--line);font-size:.9rem}
+  .author .mark{flex:0 0 auto;width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-weight:700}
+  .author b{display:block}
+
+  section{padding:44px 0;border-top:1px solid var(--line)}
+  h2{font-size:1.4rem;line-height:1.5;margin-bottom:18px}
+  h2 small{display:block;font-size:.78rem;color:var(--accent);letter-spacing:.12em;font-weight:700;margin-bottom:4px}
+  h3{font-size:1.08rem;margin:26px 0 8px}
+  p+p{margin-top:1em}
+  .muted{color:var(--ink-soft);font-size:.92rem}
+
+  /* Signature: 売却の進み具合ノート */
+  .ledger{margin-top:24px;border-left:2px solid var(--ink);padding-left:0;list-style:none}
+  .ledger li{position:relative;padding:4px 0 22px 30px}
+  .ledger li::before{content:"";position:absolute;left:-7px;top:12px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--ink)}
+  .ledger li.done::before{background:var(--ink)}
+  .ledger li.now::before{background:var(--accent);border-color:var(--accent);box-shadow:0 0 0 5px var(--accent-soft)}
+  .ledger .step{font-weight:700}
+  .ledger .tag{display:inline-block;font-size:.72rem;font-weight:700;padding:1px 8px;margin-left:8px;border-radius:3px;vertical-align:2px}
+  .ledger .done .tag{background:var(--paper-2);color:var(--ink-soft)}
+  .ledger .now .tag{background:var(--accent);color:#fff}
+  .ledger p{font-size:.92rem;color:var(--ink-soft);margin-top:2px}
+
+  table{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:14px}
+  th,td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top}
+  th{background:var(--paper-2);font-weight:700;white-space:nowrap}
+
+  .svc{padding:22px 0;border-bottom:1px dashed var(--line)}
+  .svc:last-of-type{border-bottom:none}
+  .svc .for{font-size:.82rem;font-weight:700;color:var(--accent)}
+  .svc h3{margin-top:4px}
+  .svc dl{display:grid;grid-template-columns:7em 1fr;gap:4px 12px;font-size:.9rem;margin-top:8px}
+  .svc dt{color:var(--ink-soft)}
+  .svc .btn{display:inline-block;margin-top:14px;padding:10px 20px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:700;font-size:.9rem}
+  .svc .btn:hover{background:var(--ink);color:var(--paper)}
+
+  .check{list-style:none;margin-top:10px}
+  .check li{padding:8px 0 8px 30px;position:relative;border-bottom:1px dashed var(--line)}
+  .check li::before{content:"";position:absolute;left:2px;top:15px;width:14px;height:14px;border:1.5px solid var(--ink)}
+
+  details{border-bottom:1px solid var(--line);padding:14px 0}
+  summary{cursor:pointer;font-weight:700;list-style:none}
+  summary::before{content:"Q. ";color:var(--accent)}
+  details p{margin-top:8px;font-size:.93rem;color:var(--ink-soft)}
+
+  footer{background:var(--ink);color:#d9d3c7;padding:40px 0 30px;font-size:.85rem;margin-top:20px}
+  footer h2{color:#fff;font-size:1rem;margin-bottom:8px}
+  footer section{border-top:1px solid #33493d;padding:22px 0}
+  footer section:first-child{border-top:none;padding-top:0}
+  footer a{color:#9fdcb8}
+  footer .copy{margin-top:20px;color:#8fa597;font-size:.78rem}
+
+  @media (max-width:520px){
+    header nav{display:none}
+    .svc dl{grid-template-columns:1fr}
+    .svc dt{margin-top:6px}
+    th{white-space:normal}
+  }
+</style>
+</head>
+<body>
+
+<div class="pr">本サイトはアフィリエイト広告（PR）を含みます。掲載サービスの紹介により運営者が報酬を受け取る場合があります。</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#">夜の電話占い<span>ノート</span></a>
+    <nav><a href="#free">無料特典の違い</a><a href="#choose">選び方</a><a href="#about">運営者</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <p class="kicker">夜にひとりで考え込む人のための、電話占いメモ</p>
+    <h1 class="serif">眠れない夜は、<br>誰かに話すだけで軽くなる。</h1>
+    <p>このサイトで言いたいことは二つです。<strong>電話占いは「当たるか」より「話を聞いてもらえるか」で選ぶべきです。</strong>そして<strong>最初は、無料でもらえる分の範囲だけで試すべきです。</strong>夜中に誰かに話を聞いてほしいとき、必要なのは予言ではなく、自分の気持ちを言葉にできる時間だと考えています。</p>
+    <div class="author">
+      <div class="mark">筆</div>
+      <div>
+        <b>運営者：毎日うらないメモ</b>
+        Instagramで毎日の占いメモを発信しています。占い師ではありません。電話占いを使ってみたい人が、損をせずに始められるよう情報をまとめています。
+      </div>
+    </div>
+  </div>
+
+  <section id="free">
+    <h2><small>FREE</small>無料の範囲は、サービスごとに形が違う</h2>
+    <p>「初回無料」と書いてあっても、中身はポイント・時間・クーポンとばらばらです。申し込む前に、無料分がどの形でもらえて、いつ失効するかを見るべきです。</p>
+    <table>
+      <tr><th>サービス</th><th>無料の形</th><th>受付</th></tr>
+      <tr><td>電話占いヴェルニ</td><td>登録で4,000円分のポイント。登録日を含め10日で失効</td><td>24時間</td></tr>
+      <tr><td>電話占いデスティニー</td><td>初回10分無料</td><td>24時間</td></tr>
+      <tr><td>ココナラ電話占い</td><td>新規登録で3,000円分のクーポン。1分100円から</td><td>占い師による</td></tr>
+    </table>
+    <p class="muted" style="margin-top:12px">2026年12月時点の各社の公式情報をもとにしています。特典の内容は変わることがあるため、申し込む前に公式サイトで確認してください。</p>
+  </section>
+
+  <section id="flow">
+    <h2><small>FLOW</small>無料分だけで試す手順</h2>
+    <p>お金をかけずに試すコツは、「どこから課金が始まるか」を最初に知っておくことです。</p>
+    <ol class="ledger">
+      <li class="done"><span class="step">1. 無料で会員登録</span><span class="tag">0円</span>
+        <p>メールアドレスや電話番号で登録します。ここでお金はかかりません。</p></li>
+      <li class="done"><span class="step">2. 無料分を確認する</span><span class="tag">0円</span>
+        <p>もらえたポイントや無料時間が何分ぶんになるかを計算しておきます。占い師ごとに1分あたりの料金が違うためです。</p></li>
+      <li class="now"><span class="step">3. 無料分の範囲で相談する</span><span class="tag">ここで止める</span>
+        <p>聞きたいことを1つに絞ってから電話するのがおすすめです。話がまとまっていないと、無料分が雑談で終わってしまいます。</p></li>
+      <li><span class="step">4. 続けるかを決める</span>
+        <p>無料分を使い切ると有料になります。「この人にもう一度話したい」と思えたときだけ、続ければ十分です。</p></li>
+    </ol>
+  </section>
+
+  <section id="choose">
+    <h2><small>CHOOSE</small>状況別・電話占いの選び方</h2>
+    <p>基準は「夜中に、気軽に、損をせず話せるか」です。この考え方で候補を挙げます。</p>
+
+    <div class="svc">
+      <p class="for">まとまった無料分で、何人かと話してみたい人</p>
+      <h3>電話占いヴェルニ</h3>
+      <dl>
+        <dt>無料分</dt><dd>登録で4,000円分のポイント（登録日を含め10日で失効）</dd>
+        <dt>特徴</dt><dd>24時間対応。通話料は無料</dd>
+        <dt>わたしの見方</dt><dd>無料分が大きいので、最初の1社に向いている。ただし10日で失効するので、話したい日の直前に登録すべき</dd>
+      </dl>
+    </div>
+
+    <div class="svc">
+      <p class="for">短い時間で、まず雰囲気を知りたい人</p>
+      <h3>電話占いデスティニー</h3>
+      <dl>
+        <dt>無料分</dt><dd>初回10分無料</dd>
+        <dt>特徴</dt><dd>24時間受付</dd>
+        <dt>わたしの見方</dt><dd>10分は短いので、聞きたいことを1つに絞れる人向け。「話を聞いてほしい」だけなら物足りないかもしれない</dd>
+      </dl>
+    </div>
+
+    <div class="svc">
+      <p class="for">料金の安い占い師を、自分で探したい人</p>
+      <h3>ココナラ電話占い</h3>
+      <dl>
+        <dt>無料分</dt><dd>新規登録で3,000円分のクーポン</dd>
+        <dt>特徴</dt><dd>1分100円からの占い師もいる。口コミを見て選べる</dd>
+        <dt>わたしの見方</dt><dd>1分あたりの料金が安い人を選べば、同じクーポンでも長く話せる。比べるのが好きな人に合う</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="before">
+    <h2><small>CHECK</small>使う前に決めておくこと</h2>
+    <ul class="check">
+      <li>今夜いちばん聞きたいことを1つ</li>
+      <li>使っていい金額の上限（無料分だけ、でも十分）</li>
+      <li>通話を終える時間</li>
+    </ul>
+    <p class="muted" style="margin-top:12px">電話占いは、気持ちを整理するための娯楽として使うのがいいと考えます。お金や健康、法律に関わる大事な決断は、占いではなく専門家に相談してください。</p>
+  </section>
+
+  <section id="faq">
+    <h2><small>FAQ</small>電話占いでよく出る疑問</h2>
+    <details><summary>無料だけで終わらせても大丈夫ですか？</summary>
+      <p>大丈夫です。無料分を使い切ったら、そこでやめても問題ありません。むしろ、最初は無料分だけで試すのがいちばん賢い使い方だと考えます。</p></details>
+    <details><summary>夜中でも本当につながりますか？</summary>
+      <p>24時間対応のサービスなら、深夜でも待機している占い師がいます。ただ、人気の占い師は予約で埋まっていることもあるので、何人か候補を見ておくと安心です。</p></details>
+    <details><summary>話すのが苦手でも使えますか？</summary>
+      <p>使えます。占い師は聞き役に慣れているので、「うまく話せないんですけど」と最初に言ってしまえば十分です。チャットで相談できるサービスもあります。</p></details>
+  </section>
+
+</main>
+
+<footer id="about">
+  <div class="wrap">
+    <section>
+      <h2>運営者情報</h2>
+      <p>サイト名：夜の電話占いノート<br>
+      運営者：毎日うらないメモ編集部<br>
+      お問い合わせ：Instagram <a href="https://www.instagram.com/mainichi.uranai.memo/" target="_blank" rel="noopener">@mainichi.uranai.memo</a> のDMまで</p>
+      <p>本サイトは電話占いサービスの情報をまとめたもので、占いの結果を保証するものではありません。占いは娯楽としてお楽しみください。健康・お金・法律に関わる判断は、それぞれの専門家にご相談ください。</p>
+    </section>
+    <section>
+      <h2>広告について</h2>
+      <p>本サイトはアフィリエイトプログラムを利用しており、掲載サービスへの申し込みにより運営者が報酬を受け取る場合があります。掲載内容は広告主の指示によるものではなく、運営者が調べた情報にもとづいています。特典や料金は変わることがあるため、最新情報は各社の公式サイトでご確認ください。</p>
+    </section>
+    <section>
+      <h2>プライバシーポリシー</h2>
+      <p>本サイトでは、アクセス解析のためにCookieを使用する場合があります。取得する情報に個人を特定するものは含まれません。お問い合わせでいただいた個人情報は、返信の目的以外には使用しません。</p>
+    </section>
+    <p class="copy">© 夜の電話占いノート</p>
+  </div>
+</footer>
+
+</body>
+</html>
